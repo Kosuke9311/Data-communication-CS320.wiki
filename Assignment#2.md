@@ -16,7 +16,7 @@ A wired LAN is one in which devices are connected to each other with communicati
 #### Topology
 * Bus – The Main channel is connected to secondary channels or nodes like a branch.
 * Ring – it is made of the closed-circuit which each of computer is connected to 2 neighbor computers
-* Star – It has a central computer that is connected to other computers directly, so each computer will interconnect through the central one.
+* Star – It has a central computer that is connected to other computers directly, so each computer will interconnect through the central one.<br>
 ![LAN](https://cdn.britannica.com/s:1500x700,q:85/37/24337-004-B57997F0/area-networks-bus-Ethernet-token-IBM-office.jpg)
 
 ### MAN (Metropolitan Area Network)
