@@ -26,4 +26,5 @@ if you can discover the probability of network congestion before it occurs, you 
 Changing the setting of the router will help you to prevent network congestion. You make the priority of traffic over a network. To make changes easily, you should go over the setting of Voice over IP (VoIP), which gets priority over your network. By prioritizing traffic, you can get rid of bandwidth-hog.
 
 ## References
- 
+ * Network Congestion – 5 Causes & How to Alleviate Issues with your Network being Congested! [https://www.pcwdld.com/network-congestion](https://www.pcwdld.com/network-congestion)
+ * 10 Ways to Reduce Network Congestion  [https://datapath.io/resources/blog/10-ways-to-reduce-network-congestion/](https://datapath.io/resources/blog/10-ways-to-reduce-network-congestion/)
