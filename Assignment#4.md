@@ -19,9 +19,11 @@ For example, when you go through a road which is really dangerous, you will be n
 
 ###  VPN Services and App for Improving The Network Security
 * Norton Secure VPN
-Provided by Norton, this is a VPN application which helps to exchange important information such as passwords, information of credit card and bank account during using public Wi-Fi on your smartphone, PC, tablet, and other mobile devices.
+Provided by Norton, this is a VPN application which helps to exchange important information such as passwords, information of credit card and bank account during using public Wi-Fi on your smartphone, PC, tablet, and other mobile devices.<br>
+[https://us.norton.com/products/norton-secure-vpn](https://us.norton.com/products/norton-secure-vpn)
 * Hotspot Shield VPN
-When you enjoy watching movies on YouTube, Netflix, and Prime video, you can get a secure network with Hotspot Shield VPN. Hotspot Shield VPN has the ability to stay anonymous at an encrypting skill comparable to the military level. 
+When you enjoy watching movies on YouTube, Netflix, and Prime video, you can get a secure network with Hotspot Shield VPN. Hotspot Shield VPN has the ability to stay anonymous at an encrypting skill comparable to the military level. <br>
+[https://www.hotspotshield.com/](https://www.hotspotshield.com/)
 ### Main Types of VPN
 Since a VPN is a virtual leased line, there are several types of VPNs, depending on how you want to set up a leased line like mechanism. The following are the most commonly used ones.
 #### IPsec
@@ -53,4 +55,5 @@ A computer or network device that has the ability to provide configuration infor
 In the company networks, the server computer often operates as a DHCP server along with other network management functions. On the other hand, in the home internet connection environment, broadband routers often have built-in DHCP server functions.
 
 ## References
-
+ * SNAT VS DNAT – Detailed Comparison Table  [https://ipwithease.com/snat-vs-dnat/](https://ipwithease.com/snat-vs-dnat/)
+ * DHCP: The Networking Protocol That Gives You an IP Address  [https://whatismyipaddress.com/dhcp](https://whatismyipaddress.com/dhcp)
