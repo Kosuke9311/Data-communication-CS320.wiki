@@ -29,7 +29,7 @@ Since a VPN is a virtual leased line, there are several types of VPNs, depending
 #### IPsec
 The is the abbreviation for IP security Architecture, which is a technology or mechanism for encrypting the content of a communication. Even if the content of a communication is stolen, the content can’t be read due to the encryption.
 #### L2TP/IPsec
-L2TP/IPsec has a technology called tunneling, which makes it possible to set up a virtual private line and use it as a pseudo-network. Actually, only L2TP is not enough to encrypt the contents of communication, so it is used with IPsec which is an encryption technology, which means L2TP/IPsec can protect the information by both tunnelings and encrypting.
+L2TP/IPsec has a technology called tunneling, which makes it possible to set up a virtual private line and use it as a pseudo-network. Actually, only L2TP is not enough to encrypt the contents of communication, so it is used with IPsec which is an encryption technology, which means L2TP/IPsec can protect the information by both tunneling and encrypting.
 #### PPTP
 PPTP is the abbreviation for Point to Point Tunneling Protocol, provided by Microsoft Corporation.  That’s why the user of Windows can utilize it.
 #### SSL-VPN
