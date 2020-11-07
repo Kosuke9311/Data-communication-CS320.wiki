@@ -1,6 +1,6 @@
 # Differences between VPN, NAT, and DHCP
 ## VPN
-![VPN](https://www.cloudflare.com/img/learning/security/vpn/what-is-a-vpn/what-is-a-vpn.svg)
+![VPN](https://static.nc-img.com/uxteam/lc.simple-pages/vpn-content/img/how-vpn-works.40325059.png)
 ### What Is VPN?
 VPN (Virtual Private Network) has been around for a long time as a technology to prevent third parties from stealing and tampering with information. Especially, Public network such as free Wi-Fi has a risk to be stolen personal information, so it is not good to interconnect directly through the public network. In this situation, the VPN is very helpful to protect the information. On the Internet, VPN creates a virtual leased line and allows you to have a secure route for the exchange of important information. <br>
 For example, when you go through a road which is really dangerous, you will be not safe if you are alone. However, if you take a cab to go through the road, you can get to the destination safely. VPN refers to the cab in this example, and it is a system to make safe data communication possible, protecting from the various risks. <br>
