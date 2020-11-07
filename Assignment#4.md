@@ -41,9 +41,8 @@ Private IP address is not routed on the Internet, so the receiver can’t identi
 
 ### Types of NAT
 Mainly there are two kinds of NAT. NAT performs “one to one” address translation, while NAPT (PAT) is a “multiple to one” address translation technology.
-<img align="right" width="300" height="200" src="https://i1.wp.com/ipwithease.com/wp-content/uploads/2017/09/SNAT.jpg?w=800&ssl=1"><br>
-<img align="right" width="300" height="200" src="https://i1.wp.com/ipwithease.com/wp-content/uploads/2017/09/DNAT.jpg?w=800&ssl=1"><br>
-#### NAT
+
+#### NAT<img align="right" width="300" height="200" src="https://i1.wp.com/ipwithease.com/wp-content/uploads/2017/09/SNAT.jpg?w=800&ssl=1"><img align="right" width="300" height="200" src="https://i1.wp.com/ipwithease.com/wp-content/uploads/2017/09/DNAT.jpg?w=800&ssl=1">
 DNAT (Destination Network Address Translation) is a translation from the public to a private IP address, and SNAT (Source Network Address Translation) refers to convert private to public.<br>
 #### NAPT
 The difference between NAT is that it assigns a port number to the public IP address to be converted, making it possible to convert multiple private IP addresses into a single public IP address.
