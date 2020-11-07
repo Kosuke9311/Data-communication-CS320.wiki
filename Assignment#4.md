@@ -54,5 +54,6 @@ A computer or network device that has the ability to provide configuration infor
 In the company networks, the server computer often operates as a DHCP server along with other network management functions. On the other hand, in the home internet connection environment, broadband routers often have built-in DHCP server functions.
 
 ## References
+ * How does VPN work? [https://www.namecheap.com/vpn/how-does-vpn-virtual-private-network-work/](https://www.namecheap.com/vpn/how-does-vpn-virtual-private-network-work/)
  * SNAT VS DNAT – Detailed Comparison Table  [https://ipwithease.com/snat-vs-dnat/](https://ipwithease.com/snat-vs-dnat/)
  * DHCP: The Networking Protocol That Gives You an IP Address  [https://whatismyipaddress.com/dhcp](https://whatismyipaddress.com/dhcp)
