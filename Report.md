@@ -70,6 +70,9 @@ Two NASA earth observation satellites (Landsat-7 and Terra AM-1) are attacked fo
 ## Conclusion:
 Safety and security satellite communication systems are essential to achieve innovation for infrastructure including space. The ways of attack get more and more sophisticated as the technologies grow up, so people should keep changing and updating the security systems. Anyway, satellite data communication will be greater and more interesting, so we can’t take our eyes off from its amazing development!!
 
-
-
+## References
+ * Unsecured satellite communications present a gateway to hackers  [https://www.securityinfowatch.com/cybersecurity/article/21144996/unsecured-satellite-communications-present-a-gateway-to-hackers](https://www.securityinfowatch.com/cybersecurity/article/21144996/unsecured-satellite-communications-present-a-gateway-to-hackers)
+* Protecting everyday life – How Airbus protects satellite systems against attacks  [https://airbus-cyber-security.com/news/protecting-everyday-life-how-airbus-protects-satellites-against-attacks/](https://airbus-cyber-security.com/news/protecting-everyday-life-how-airbus-protects-satellites-against-attacks/)
+* Why Satellite Cybersecurity Must Be Prioritized in the New Frontier  [https://www.nextgov.com/ideas/2020/05/why-satellite-cybersecurity-must-be-prioritized-new-frontier/164977/](https://www.nextgov.com/ideas/2020/05/why-satellite-cybersecurity-must-be-prioritized-new-frontier/164977/)
+* Why Satellite Security is Important  [https://threatmodeler.com/why-satellite-security/](https://threatmodeler.com/why-satellite-security/)
 
