@@ -27,20 +27,20 @@ An Iranian company jammed the British human rights group’s satellite broadcast
 **Iraq (2003)/ Jamming of GPS**<br>
 The U.S. military destroyed sic GPS signal jamming devices for the Iraqi Army’s guided weapons. Numerous cases of GPS signal jamming by such devices during the 2003 Iraq war.
 #### Cyber-attack (from The Ground)
-
+![CyberAttack](https://user-images.githubusercontent.com/70962693/98502601-10b83800-2218-11eb-9e33-4ce55f832675.png)
 ##### Case
 **America (2014)**<br>
 The U.S. National Oceanic and Atmospheric Administration's (NOAA) weather observation network has been compromised by hackers who are suspected to be Chinese.<br>
 The data was hacked and temporarily disabled. It is not known what data was stolen, but weather data from NOAA's satellites was hacked. This includes important information used for hurricane predictions and other purposes, as well as for distribution to other countries.
 
 #### Cyber-attack (Misuse of Satellite Communication)
-
+![CyberAttack2](https://user-images.githubusercontent.com/70962693/98502612-17df4600-2218-11eb-8f82-b038fc641ffc.png)
 ##### Case
 **Russia (2015)/ Infiltrate Their Networks, Spy**<br>
 Cyber-attacks by the Turla, cyber spy group, believed to be related to Russia. The malware was infected by government agencies, the military, educational and pharmaceutical companies in more than 45 countries. 
 
 #### Taking Over The Operation (Misuse of Satellite Communication)
-
+![TakingOver](https://user-images.githubusercontent.com/70962693/98502637-23327180-2218-11eb-8b93-49e5302ad692.png)
 ##### Case
 **America (2007, 2008)/ Taking over the satellite operation**<br>
 Two NASA earth observation satellites (Landsat-7 and Terra AM-1) are attacked for totally at least 4 attacks by a group of hackers and lost control for a few minutes. It has been hacked through the Internet in Norway.
@@ -65,6 +65,7 @@ Two NASA earth observation satellites (Landsat-7 and Terra AM-1) are attacked fo
     Periodically, check the devices
 
 #### Monitoring and Removing Malware
+![PreventAttack](https://user-images.githubusercontent.com/70962693/98502644-275e8f00-2218-11eb-9953-d2b170f06c5a.png)
 
 ## Conclusion:
 Safety and security satellite communication systems are essential to achieve innovation for infrastructure including space. The ways of attack get more and more sophisticated as the technologies grow up, so people should keep changing and updating the security systems. Anyway, satellite data communication will be greater and more interesting, so we can’t take our eyes off from its amazing development!!
