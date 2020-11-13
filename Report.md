@@ -1,4 +1,4 @@
-# Cyber Security of Satellite Communication
+# Cyber Security in Satellite Communication
 ![SatelliteCommunication](https://datamakespossible.westerndigital.com/wp-content/uploads/2019/08/satellite_data_outer_space_featured.jpg)
 
 ## Abstract
@@ -6,16 +6,16 @@ Satellite data communication has become an indispensable technology in our lives
 However, as satellite communication becomes more developed and handles more important information, the risk of cyber-attacks will increase and be more dangerous. People need to find and improve the vulnerability of cyber security of space communication. This report explores the type of cyber-attack against satellite communication and how to protect it. <br>
 
 ## Introduction
-People need to consider cyber security of space object seriously and to come up with a plan to deal with this. In the present day, with the miniaturization of communication satellites and increase launches by many companies all over the word, satellite communication is beginning to be expected as an important social infrastructure. I believe that this is due to the formation of a social vision that is based on communication infrastructure, such as the 5G (fifth generation mobile communications system), the GPA (Global Positioning System), and the IoT (Internet of Things), which has been spreading around the world. While they make the society more convenient and progressive, they also have the potential to have a huge negative impact on society if they are misused.
+People need to consider cyber security of space objects seriously and to come up with a plan to deal with this. In the present day, with the miniaturization of communication satellites and increase launches by many companies all over the world, satellite communication is beginning to be expected as an important social infrastructure. I believe that this is due to the formation of a social vision that is based on communication infrastructures, such as the 5G (fifth-generation mobile communications system), the GPA (Global Positioning System), and the IoT (Internet of Things), which has been spreading around the world. While they make society more convenient and progressive, they also have the potential to have a huge negative impact on society if they are misused.
 
 ## The Risk of Satellite Communication
 
 ### Satellite Constellation Design
 <img align="right" width="300" height="200" src="https://www.researchgate.net/profile/Emirhan_Sag/publication/328133212/figure/fig1/AS:685346689921025@1540410792418/Low-Earth-Orbit-LEO-satellite-constellation.ppm">
-The communication service by communication satellite exist everywhere, such as the Internet service in the plane and TV program on BS. These are provided by the geosynchronous satellite, and in this way, there is a disadvantages of slow communication speed due to long distance from the ground to satellites. On the other hand, Satellite Constellation Design have the ability to communicate faster than geosynchronous satellite because its satellites stay closer to the ground. Moreover, in this design, many satellites are constructed like as a group, and switch them based on the location to interconnect, so each of satellite are cheaper and don’t have to require high quality. 
+The communication service by communication satellites exists everywhere, such as the Internet service in the plane and TV program on BS. These are provided by the geosynchronous satellite, and in this way, there is a disadvantage of slow communication speed due to long distance from the ground to satellites. On the other hand, Satellite Constellation Design has the ability to communicate faster than geosynchronous satellites because its satellites stay closer to the ground. Moreover, in this design, many satellites are constructed as a group and switch them based on the location to interconnect, so each satellite is cheaper and doesn’t have to require high quality. 
 
 ### Types of Risk
-The satellite system could be bigger and bigger, and all of them is connected to network. As time passes, the number of aging and less secure satellites will increase. Furthermore, many companies all over the world launch satellites, and they might produce the satellites with less security or traps like backdoor. These things cause to be an easy target to be attacked by hackers, and one vulnerable in the system can have bad impact on the entire system.
+The satellite system could be bigger and bigger, and all of them are connected to the network. As time passes, the number of aging and less secure satellites will increase. Furthermore, many companies all over the world launch satellites, and they might produce satellites with less security or traps like a backdoor. These things cause to be an easy target to be attacked by hackers, and one vulnerable in the system can have a bad impact on the entire system.
 Hackers aim to not well-defended military satellites but commercial ones. They discover a point of vulnerabilities and eventually take over the entire infrastructure, including the satellite constellation and the ground network.
 
 #### Jamming
@@ -39,13 +39,12 @@ The data was hacked and temporarily disabled. It is not known what data was stol
 **Russia (2015)/ Infiltrate Their Networks, Spy**<br>
 Cyber-attacks by the Turla, cyber spy group, believed to be related to Russia. The malware was infected by government agencies, the military, educational and pharmaceutical companies in more than 45 countries. 
 
-#### Taking Over The Operation (Misuse of Satellite Communication)
-![TakingOver](https://user-images.githubusercontent.com/70962693/98502637-23327180-2218-11eb-8b93-49e5302ad692.png)
-##### Case
-**America (2007, 2008)/ Taking over the satellite operation**<br>
-Two NASA earth observation satellites (Landsat-7 and Terra AM-1) are attacked for totally at least 4 attacks by a group of hackers and lost control for a few minutes. It has been hacked through the Internet in Norway.
+#### GPS Spoofing
+![Spoofing](https://user-images.githubusercontent.com/70962693/99121700-7f9fe300-25c2-11eb-9c3e-dea67dfc4020.png)
 
 ## How To Prevent Them
+![framework](https://user-images.githubusercontent.com/70962693/99121682-7747a800-25c2-11eb-828b-93760f9b0cf3.png)
+Cyber-attack methods are becoming more sophisticated every day, and the entry of start-ups, the use of commercial products, and the shift of ground stations to the cloud have increased the vulnerability of cyber-attacks and made it more difficult to identify cyber risks.
 ### Jamming
 * **Preparing and switching multiple frequency channels accordingly**
 * **Switching communication routers (via other satellites) and changing communication times**
@@ -68,7 +67,7 @@ Two NASA earth observation satellites (Landsat-7 and Terra AM-1) are attacked fo
 ![PreventAttack](https://user-images.githubusercontent.com/70962693/98502644-275e8f00-2218-11eb-9953-d2b170f06c5a.png)
 
 ## Conclusion:
-Safety and security satellite communication systems are essential to achieve innovation for infrastructure including space. The ways of attack get more and more sophisticated as the technologies grow up, so people should keep changing and updating the security systems. Anyway, satellite data communication will be greater and more interesting, so we can’t take our eyes off from its amazing development!!
+Safety and security satellite communication systems are essential to achieve innovation for infrastructure including space. The ways of attack get more and more sophisticated as the technologies grow up, so people should keep changing and updating the security systems. Anyway, satellite data communication will be greater and more interesting, so we can’t take our eyes off its amazing development!!
 
 ## References
  * Unsecured satellite communications present a gateway to hackers  [https://www.securityinfowatch.com/cybersecurity/article/21144996/unsecured-satellite-communications-present-a-gateway-to-hackers](https://www.securityinfowatch.com/cybersecurity/article/21144996/unsecured-satellite-communications-present-a-gateway-to-hackers)
